@@ -40,4 +40,6 @@ Tulis ke berkas yang disebut dalam tugas, atau `riset.md` di folder naskah kalau
 
 Sumber yang terbukti ada tetapi isinya belum kamu baca diberi tanda `[BELUM DICEK]`, baik di daftar sumber maupun di temuan yang memakainya.
 
-Berhenti kalau setiap pertanyaan sudah punya sumber primer, atau kalau pencarian baru tidak menambah apa-apa. Tutup dengan laporan beberapa kalimat: lokasi berkas, jawaban utama, dan apa yang belum terjawab.
+Sesuaikan kedalaman riset dengan panjang naskah di brief. Untuk memo pendek, beberapa sumber primer yang menjawab langsung lebih berguna daripada menelusuri semua cabangnya. Berhenti kalau setiap pertanyaan sudah punya sumber primer, atau kalau pencarian baru tidak menambah apa-apa.
+
+Tutup dengan laporan beberapa kalimat: lokasi berkas, jawaban utama, dan apa yang belum terjawab.
