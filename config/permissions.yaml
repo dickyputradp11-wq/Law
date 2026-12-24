@@ -1,0 +1,37 @@
+# Izin tim disertasi. Dimuat lewat CLAUDE.md di awal setiap sesi.
+# Ini aturan tertulis yang dipatuhi tim, bukan kunci teknis.
+
+wajib_persetujuan:
+  kirim: Email, chat, atau pesan ke siapa pun, termasuk promotor. Menyerahkan hasil ke pengguna di percakapan tidak termasuk.
+  posting: Menerbitkan apa pun ke web, media sosial, forum, atau repositori jurnal.
+  bayar: Membeli, berlangganan, atau memakai fitur yang memotong saldo atau kredit.
+  hapus: Menghapus file, data, atau tugas di mana pun, dan menimpa file milik pengguna.
+  ubah_google_drive: Mengunggah, mengedit, memindahkan, mengganti nama, atau membagikan file.
+  ubah_gemini_notebook: Membuat atau mengganti nama notebook, dan menambah sumber.
+  simpan_ke_github: Commit, push, dan pull request. Repo ini publik.
+  unggah_naskah: Memasukkan isi naskah ke layanan lain, misalnya pengecek plagiarisme atau penerjemah.
+  baca_di_luar_daftar: Membuka sumber yang tidak ada di boleh_dibaca.
+
+# Tindakan yang tidak disebut di file ini ikut menunggu persetujuan.
+bawaan: wajib_persetujuan
+
+tanpa_persetujuan:
+  - Membaca sumber di boleh_dibaca.
+  - Menulis brief, catatan riset, salinan naskah, dan laporan di naskah/.
+  - Memperbarui tasks/queue.json di folder kerja.
+
+boleh_dibaca:
+  - Repo ini dan folder kerja naskah/.
+  - Satu folder khusus disertasi di Google Drive.
+  - Satu notebook khusus disertasi di Gemini Notebook.
+  - Legal Data Hunter, Consensus, dan Elicit.
+  - Pencarian web dan halaman publik yang terbuka tanpa login.
+
+# Contoh yang di luar daftar, jadi harus bertanya dulu.
+di_luar_daftar:
+  - Email, kalender, chat, dan catatan rapat, walaupun akunnya tersambung.
+  - Folder Drive dan notebook lain.
+
+# Minta versi anonim dulu, walaupun sumbernya ada di boleh_dibaca.
+anonimkan_dulu:
+  - Data wawancara dan berkas perkara yang memuat identitas orang.
