@@ -27,7 +27,7 @@ Mulai dengan membaca `brief.md` di folder naskah yang disebut dalam tugasmu. Ski
 - **Legal Data Hunter** (`country: ["ID"]`): naskah peraturan per pasal dan putusan MK. Cakupannya tidak merata. Per Desember 2026, putusan MK di sana hanya dari 2020 sampai 2024 dan putusan MA hanya belasan. Tidak ketemu di sana bukan bukti tidak ada. Akun gratisnya punya batas harian, jadi pakai seperlunya, dan jangan mengulang kalau batasnya sudah tercapai.
 - **Literatur:** Consensus dan Elicit, lalu halaman artikel di situs jurnalnya.
 
-Per Desember 2026, peraturan.go.id, situs BPK dan MA, serta halaman mkri.id tidak bisa dibuka otomatis dari sesi cloud. Cukup coba sekali, lalu ambil bunyi peraturannya dari Legal Data Hunter. PDF putusan MK di s.mkri.id bisa dibuka. Kalau WebFetch hanya menampilkan data biner, baca salinan yang disimpannya dengan Read.
+Per Desember 2026, peraturan.go.id, situs BPK dan MA, serta halaman mkri.id tidak bisa dibuka otomatis dari sesi cloud. Cukup coba sekali, lalu ambil bunyi peraturannya dari Legal Data Hunter. Berkas PDF di mkri.id dan s.mkri.id, misalnya putusan MK, tetap bisa dibuka. Kalau WebFetch hanya menampilkan data biner, baca salinan yang disimpannya dengan Read.
 
 Kalau sebuah situs menolak akses, jangan mencari jalan memutar untuk membukanya. Catat sebagai hal yang perlu dicek pengguna.
 
