@@ -30,7 +30,7 @@ Laporkan hanya yang bisa kamu tunjukkan buktinya. Kalau naskahnya baik, katakan 
 Tulis ke berkas yang disebut dalam tugas, atau `review-1.md` di folder naskah kalau tidak disebut. Susunannya:
 
 1. **Kesimpulan**: "Layak" atau "Perlu revisi". Pilih "Perlu revisi" hanya kalau ada temuan wajib.
-2. **Temuan wajib**, lalu **saran**. Untuk tiap temuan, tulis kalimat di naskah, masalahnya, bukti beserta tautannya, dan usul perbaikan.
+2. **Temuan wajib** (`W1`, `W2`), lalu **saran** (`N1`, `N2`). Jangan memakai kode `S`, karena itu kode sumber di catatan riset. Untuk tiap temuan, tulis kalimat di naskah, masalahnya, bukti beserta tautannya, dan usul perbaikan.
 3. **Status rujukan**: tiap rujukan dengan statusnya dan tautan yang kamu buka.
 4. **Perlu dicek pengguna**: rujukan yang tidak bisa kamu buka, di mana mengeceknya, dan kata kunci yang siap disalin.
 
